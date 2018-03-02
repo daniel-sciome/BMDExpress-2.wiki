@@ -3,18 +3,18 @@
 Working with .bmd files from the original version of BMDExpress
 ------------------
 
-[A video tutorial demonstrating how to import .bmd files can be found at this link.](https://www.youtube.com/watch?v=I2cvHMwuuKI&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=14)
+[Video tutorial demonstrating how to import .bmd files](https://www.youtube.com/watch?v=I2cvHMwuuKI&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=14)
 
-In order to import project files (.bmd) from old version of BMDExpress go the `File > Import BMD File` and then select your .bmd file. Note: when importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. In order to update the analysis the Expression Data should re-imported, associated with the updated annotations and a complete re-analysis performed.
+In order to import project files (.bmd) from version 1.x of BMDExpress s `File > Import BMD File` and then select your .bmd file. Note: when importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. In order to update the analysis the Expression Data should re-imported, associated with the updated annotations and a complete re-analysis performed.
 
 Update Annotations
 ------------------
 
-[A video tutorial demonstrating how to update annotations can be found at this link.](https://www.youtube.com/watch?v=JgmLz1kq1cg&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=2)
+[Video tutorial demonstrating how to update annotations](https://www.youtube.com/watch?v=z1nf2GX93uk&index=3&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. Click `File > Update Annotations` to select annotations to be updated.
+Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click 'File > Update Annotations')
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-update-annotations.png)
+![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/select-update-annotations.png)
 
 You can use the checkboxes on the left side of the popup to choose which annotation(s) you would like to update. When finished, click `Update`.
 
