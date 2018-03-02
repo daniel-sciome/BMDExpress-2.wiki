@@ -26,8 +26,6 @@ Configure statistical filter and Fold Change options. Click 'Start'.
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
-
-
 #### Fold Change Parameters
 
 -   **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
