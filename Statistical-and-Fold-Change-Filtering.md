@@ -1,22 +1,32 @@
-[Video tutorial demonstrating how to setup statistical filtering](https://www.youtube.com/watch?v=b60-gaWBME4&index=12&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+[Video tutorial demonstrating how to setup statistical filtering](https://www.youtube.com/watch?v=YmzF4rXagzo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=6)
 
-The ANOVA and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without performing ANOVA or fold change filtering. We recommend filtering to reduce noise and modeling run time.
+ANOVA, Williams trend, Oriogen, and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded withoutfiltering beforehand. We recommend filtering to reduce noise and modeling run time.
 
-The number of probe sets contained within a given microarray is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, together with a false discovery rate correction[2] for multiple comparisons is provided.
+The number of probe sets contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, together with a false discovery rate correction[2] for multiple comparisons, Williams trend test, blah-blah, and Oriogen blah-blah are provided.
 
-Choose data set(s) from the Data Tree. You can select multiple expression data sets by using `Shift + Left Click` and `Ctrl + Left Click`. After you have chosen the data set(s) to be run, select `Tools > One-way ANOVA`.
+After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'Oriogen' from the 'Tools' menu.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-anova.png)
+![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/select-anova.png)
 
-Configure ANOVA and Fold Change options, and click `Start`.
+Configure statistical filter and Fold Change options. Click 'Start'.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
+![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/popup-anova-parameters.png)
 
-### One-Way ANOVA Options
+### One-Way ANOVA / Williams Trend Test Options
 
 -   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+
+### Oriogen Options
+
+-   **P-Value Cutoff:**
+-   **Number of Initial Bootstrap Samples:**
+-   **Shrinkage Adjustment Percentile:**
+-   **Multiple Testing Correction:** False discovery rate correction.[2]
+-   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+
+
 
 #### Fold Change Parameters
 
