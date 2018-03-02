@@ -3,15 +3,15 @@ Introduction
 
 BMDExpress 2.2 is a desktop application that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which various cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the doseiresponse curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
 
-[Example BMDExpress 2.2 expression data file](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
+[Example BMDExpress 2.2 expression data file](https://github.com/auerbachs/BMDExpress-2.2/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
 
-[Example BMDExpress 2.2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20BMDExpress2%20Project.bm2)
+[Example BMDExpress 2.2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2.2/blob/master/Example%20BMDExpress2%20Project.bm2)
 
 Basic Workflow
 --------------
 [Quickstart video](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/workflow.png)
+![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/workflow.png)
 
 [Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 2.2 GitHub site. Before importing data, annotations must be present locally.
 
@@ -31,7 +31,7 @@ The model that best describes the data without having too much complexity is sel
 
 Once the best model is identified, [probe/probeset identifiers are mapped onto unique genes](Functional-Classifications) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
 
-Unlike previous releases of BMDExpress, BMDExpress 2 is configured to permit batchwise computation of multiple data sets at every step of the workflow. This is accomplished by standard multi-select keyboard/mouse click combinations, depending on the host operating system.
+Batchwise processing of multiple data sets is available at every step of the workflow. This is accomplished by standard multi-select keyboard/mouse click combinations, depending on the host operating system.
 
 [Results can then be exported](Overview-of-the-Main-View#exporting-analyses) for further analysis in other software packages.
 
