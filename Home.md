@@ -40,4 +40,4 @@ Project files from BMDExpress 2 are saved in `.bm2` format. However, .bmd projec
 Tutorial Videos
 ---------------
 
-A playlist of video tutorials created by Scott Auerbach for BMDExpress 2 can be found [at this link on YouTube](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc). Videos will also be linked in each section for their relevant functions.
+A [playlist of video tutorials] (https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc) created by Scott Auerbach is available. Videos will also be linked in each section for their relevant functions.
