@@ -9,7 +9,7 @@ BMDExpress 2.2 is a desktop application that enables analysis of dose-response d
 
 Basic Workflow
 --------------
-[Quickstart video](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
+[Quickstart video](https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
 ![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/workflow.png)
 
