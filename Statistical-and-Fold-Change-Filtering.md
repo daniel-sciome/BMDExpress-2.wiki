@@ -12,6 +12,8 @@ Configure statistical filter and Fold Change options. Click 'Start'.
 
 ![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/popup-anova-parameters.png)
 
+[Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
+
 ### One-Way ANOVA / Williams Trend Test Options
 
 -   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
@@ -32,9 +34,9 @@ Configure statistical filter and Fold Change options. Click 'Start'.
 -   **Log Transformation:** Log base 2 transformation is the default for computing fold change, but base 10, *e* or no transformation are also available as options should they be appropriate to your data set. If your data is log transformed when it is loaded into BMDExpress then the "Log Transformation" box should be checked with the appropriate base selected.
 -   **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 
-### One-way ANOVA Results
+### Data Filtering Results
 
-[A video tutorial describing One-way ANOVA results in more detail can be found at this link.](https://www.youtube.com/watch?v=ngyy7sx53NI&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=11)
+[Video tutorial describing data filtering results in detail](https://www.youtube.com/watch?v=YDOwjQtfLLc&index=7&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
 Results are tabulated in the results table. Output consists of:
 
