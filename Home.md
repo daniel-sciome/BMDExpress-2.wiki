@@ -1,21 +1,21 @@
 Introduction
 ============
 
-BMDExpress 2.2 is a desktop application that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which various cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the doseiresponse curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
+BMDExpress 2 is a desktop application that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which various cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the doseiresponse curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
 
-[Example BMDExpress 2.2 expression data file](https://github.com/auerbachs/BMDExpress-2.2/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
+[Example BMDExpress 2 expression data file](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
 
-[Example BMDExpress 2.2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2.2/blob/master/Example%20BMDExpress2%20Project.bm2)
+[Example BMDExpress 2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20BMDExpress2%20Project.bm2)
 
 Basic Workflow
 --------------
 [Quickstart video](https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/workflow.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/workflow.png)
 
-[Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 2.2 GitHub site. Before importing data, annotations must be present locally.
+[Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 2 GitHub site. Before importing data, annotations must be present locally.
 
-[Gene expression data is first imported into BMDExpress 2.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted. Excel files are not currently supported, but tab-delimited `.txt`, `.csv`, and `.dat` files are supported. Data sets can be prefiltered outside of BMDExpress (i.e., features can be removed through statistical filtering) and a subset of the data can be loaded and modeled. Alternatively the data set can be loaded in its entirety and filtered within BMDExpress (see below).
+[Gene expression data is first imported into BMDExpress.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted. Excel files are not currently supported, but tab-delimited `.txt`, `.csv`, and `.dat` files are supported. Data sets can be prefiltered outside of BMDExpress (i.e., features can be removed through statistical filtering) and a subset of the data can be loaded and modeled. Alternatively the data set can be loaded in its entirety and filtered within BMDExpress (see below).
 
 [Gene expression dose-response data is then (optionally) processed](Statistical-and-Fold-Change-Filtering) using one of several choices of statistical model, and a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis.
 
