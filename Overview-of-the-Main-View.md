@@ -121,6 +121,4 @@ Charts may be enlarged by clicking on the arrow icon in the upper right of the c
 
 Some charts have adjustable features that are found under the sprocket icon in the upper right of the chart.
 
-**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the checkbox "Show all graph nodes" to visualize all data points.**
-
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-individual-chart.png)
