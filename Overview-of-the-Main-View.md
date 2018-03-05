@@ -56,7 +56,7 @@ Right-click on an individual data set, then click `Export` to export the analysi
 
 Right-click on an individual data set in either [One-way ANOVA](One-way-ANOVA), [Williams Trend](Williams-Trend), [Oriogen](Oriogen), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications) sections, and select `Spreadsheet View`.
 
-A new window will appear with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. From this view you can click the `+ <-- Add/Remove dataset in visualizations` button and select additional data sets to view in that same popup. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed should not be affected by any other actions in the main window.
+A new window will appear with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed will not be affected by any other actions in the main window.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-spreadsheet-view.png)
 
