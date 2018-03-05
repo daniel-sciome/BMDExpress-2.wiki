@@ -42,25 +42,21 @@ Data Selection Area
 
 The *Data Selection Area* is used to navigate between the various analyses that have been performed in the current project. The dropdown is for choosing among the different data views; imported data, filtered data, benchmark analyses, and categorical analyses. Within a data view, ticking boxes next to the experiment name causes the charts and results table to update, displaying the selected data set(s). Metadata for the highlighted row in the experiment list is displayed in the metadata panel at the bottom left.
 
-### Data Tree Additional Functions
+### Data Selection Area Additional Functions
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-export.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-export.png)
 
 By right-clicking on an individual analysis, you can choose to `Rename` or `Remove` the analysis.
 
 ### Exporting Analyses
 
-[A video tutorial that covers the export functions in more detail can be found at this link.](https://www.youtube.com/watch?v=6-BpK1uBhvw&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=5)
+Right-click on an individual data set, then click `Export` to export the analysis to a tab-separated text file.
 
-Right-click on an individual data set, then click `Export` to export the analysis.
-
-You may also batch-export multiple analyses by `Ctrl + Left Click`ing individual analyses to select more than one, or `Shift + Left Click` the first and last analyses to be exported to select all analyses between those two, then `Right-click` and choose `Export`.
-
-This will open up a new dialog where you can rename the tab-delimited .txt file before it is saved in your desired location.
+You may also batch-export multiple analyses by multi-selecting analyses, then `Right-click` and choose `Export`.
 
 ### Spreadsheet View
 
-Right-click on an individual data set in either [One-way ANOVA](One-way-ANOVA), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications) sections, and select `Spreadsheet View`.
+Right-click on an individual data set in either [One-way ANOVA](One-way-ANOVA), [Williams Trend](Wil), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications) sections, and select `Spreadsheet View`.
 
 A new window will popup with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. From this view you can click the `+ <-- Add/Remove dataset in visualizations` button and select additional data sets to view in that same popup. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed should not be affected by any other actions in the main window.
 
