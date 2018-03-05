@@ -1,6 +1,6 @@
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-view-complete.png)
 
-Once data has been analyzed either via [Statistical Filter](Statistical-Filtering), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the layout of the main viewing window will change when an analysis is selected from any of those sections in the *Data Selection Area*.
+Once data has been analyzed either via [Statistical Filter](Statistical-and-Fold), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the layout of the main viewing window will change when an analysis is selected from any of those sections in the *Data Selection Area*.
 
 Main Toolbar
 ------------
