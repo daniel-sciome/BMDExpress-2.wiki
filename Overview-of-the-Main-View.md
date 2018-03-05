@@ -30,12 +30,12 @@ Main Toolbar
 
 ### Help
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-help-menu.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-help-menu.png)
 
 -   **Tutorial:** [A link to this documentation.](Home)
--   **Credits:** [A popup containing all contributors to the software.](https://github.com/auerbachs/BMDExpress-2.0)
--   **About:** [A popup containing general information about the software.](https://github.com/auerbachs/BMDExpress-2.0)
--   **License:** [A popup containing all license information regarding this software.](https://github.com/auerbachs/BMDExpress-2.0)
+-   **Credits:** [A popup containing all contributors to the software.](https://github.com/daniel-sciome/BMDExpress-2.0)
+-   **About:** [A popup containing general information about the software.](https://github.com/daniel-sciome/BMDExpress-2.0)
+-   **License:** [A popup containing all license information regarding this software.](https://github.com/daniel-sciome/BMDExpress-2.0)
 
 Data Selection Area
 ---------
@@ -109,13 +109,15 @@ Charts
 
 The central panel containing all visualizations for selected analyses.
 
-The available visualizations differ for each analysis type.
+The available visualizations differ for each analysis type:
 
 -   [One-way ANOVA Visualizations](One-way-ANOVA#one-way-anova-visualizations)
+-   [Williams Trend Test Visualizations](Williams-Trend-Test#williams-trend-test-visualizations)
+-   [Oriogen Visualizations](Oriogen#oriogen-visualizations)
 -   [Benchmark Dose Visualizations](Benchmark-Dose-Analysis#benchmark-dose-visualizations)
 -   [Functional Classification Visualizations](Functional-Classifications#functional-classification-visualizations)
 
-Depending on your screen size, you may need to adjust some of the panels and/or use the vertical and horizontal scrollbars in the charts panel in order to see all of the available charts.
+Depending on screen size, you may need to adjust some of the panels and/or use the vertical and horizontal scrollbars in the charts panel in order to see all of the available charts.
 
 Charts may be enlarged by clicking on the arrow icon in the upper right of the chart.
 
@@ -123,4 +125,4 @@ Some charts have adjustable features that are found under the sprocket icon in t
 
 **NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the checkbox "Show all graph nodes" to visualize all data points.**
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-individual-chart.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-individual-chart.png)
