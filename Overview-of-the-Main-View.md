@@ -1,4 +1,4 @@
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-view-complete.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-view-complete.png)
 
 Once data has been analyzed either via [One-way ANOVA](One-way-ANOVA), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the layout of the main viewing window will change when an analysis is selected from any of those sections in the *Data Tree*.
 
@@ -7,7 +7,7 @@ Main Toolbar
 
 ### File
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-file-menu.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-file-menu.png)
 
 -   **Open Project:** Opens a dialog that allows you to choose an existing `.bm2` file.
     -   The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import BMD file function*” described below.
