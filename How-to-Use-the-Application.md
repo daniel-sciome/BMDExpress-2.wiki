@@ -14,7 +14,7 @@ Update Annotations
 
 Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click 'File > Update Annotations')
 
-![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/select-update-annotations.png)
+![](https://github.com/daniel-sciome/BMDExpress-2/blob/master/media/select-update-annotations.png)
 
 Use the checkboxes on the left side of the popup to choose which annotation(s) you would like to update. When finished, click `Update`.
 
@@ -30,6 +30,7 @@ Import Dose-Response Data
 The first step in the workflow is to import gene expression data from a tab-delimited plain text file. We recommend using log-transformed data although this is not necessary. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. Subsequent rows contain the data for one probe/gene. An optional header row may also be included, in which case it must be the first row and the doses must be in the second row. You will be prompted when loading the data to indicate if the first row contains sample labels. [Example data files are provided in the BMDExpress 2.2 installation folder](#example-dataset).
 
 Click `File > Import Expression Data`.
+
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-import-data.png)
 
 Navigate to the folder containing your file(s), and select your data. You may import multiple files at once on this screen. Then click `Open`.
