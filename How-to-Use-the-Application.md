@@ -3,8 +3,6 @@
 Working with .bmd files from the original version of BMDExpress
 ------------------
 
-[Video tutorial demonstrating how to import .bmd files](https://www.youtube.com/watch?v=I2cvHMwuuKI&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=14)
-
 In order to import project files (.bmd) from version 1.x of BMDExpress choose `File > Import BMD File` and then navigate to your .bmd file. Note: when importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. If it is desired to update the genomic analysis, the Expression Data should re-imported, associated with the updated annotations, and re-analysis from start to finish performed.
 
 Update Annotations
