@@ -1,6 +1,6 @@
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-view-complete.png)
 
-Once data has been analyzed either via [One-way ANOVA](One-way-ANOVA), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the layout of the main viewing window will change when an analysis is selected from any of those sections in the *Data Tree*.
+Once data has been analyzed either via [Statistical Filter](Statistical-Filtering), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the layout of the main viewing window will change when an analysis is selected from any of those sections in the *Data Selection Area*.
 
 Main Toolbar
 ------------
@@ -10,17 +10,17 @@ Main Toolbar
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-file-menu.png)
 
 -   **Open Project:** Opens a dialog that allows you to choose an existing `.bm2` file.
-    -   The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import BMD file function*” described below.
+    -   The project file format for BMDExpress 2.2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2.2 by using the “*Import BMD file function*” described below.
 -   **Import Expression Data:** [Opens a dialog that allows you to select data to be imported into the current project.](How-to-Use-the-Application#import-dose-response-data)
 -   **Import BMD File:** Imports a `.bmd` file (project file format from the previous version of BMDExpress).
 -   **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](Overview-of-the-Main-View/_edit#exporting-analyses)
 -   **Save Project As:** Saves the current project under a different name.
--   **Close Project:** Closes the current project without exiting the program completely.
+-   **Close Project:** Closes the current project without exiting the program.
 -   **Update Annotations:** Opens a dialog that allows you to [update the annotation files](How-to-Use-the-Application#update-annotations) used to parse raw data into Entrez Gene IDs.
 
 ### Tools
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-tool-menu.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-tool-menu.png)
 
 -   [**One-way Anova**](One-way-ANOVA)
 -   [**Benchmark Dose Analysis**](Benchmark-Dose-Analysis)
