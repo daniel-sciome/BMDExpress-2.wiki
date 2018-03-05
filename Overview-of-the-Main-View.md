@@ -87,9 +87,9 @@ Visualizations Panel
 Filters Panel
 -------------
 
-Allows the user to select and apply specific data filters. The options available in the filters panel differ based on the selected analysis type/result (i.e. [One-way ANOVA](One-way-ANOVA), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), and [Functional Classification](Functional-Classifications)).
+Allows the user to select and apply specific data filters. The options available in the filters panel differ based on the selected analysis type/result (i.e. [One-way ANOVA](One-way-ANOVA), [Williams](Williams-Trend-Test), [Oriogen](Oriogen), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), and [Functional Classification](Functional-Classifications)).
 
-Filters update the data viewed in the charts and results table section as soon as they are entered. There is no need to click an *apply* button to render any changes to the filters. You do need to make sure that the `Apply Filter` button is checked in the [toggles](#toggles-panel) section though.
+Filters update the data viewed in the charts and results table section as soon as they are entered. There is no need to click an *apply* button to render any changes to the filters. You do need to make sure that the `Apply Filter` checkbox is ticked in the [toggles](#toggles-panel) section though.
 
 Results Table
 -------------
@@ -97,14 +97,12 @@ Results Table
 The columns of the results table differ based on the current analysis.
 
 -   [One-way ANOVA Results](One-way-ANOVA#one-way-anova-results)
+-   [Williams Results](Williams-Trend-Test#williams-results)
+-   [Oriogen Results](Oriogen#oriogen-results)
 -   [Benchmark Dose Results](Benchmark-Dose-Analysis#benchmark-dose-results)
 -   [Functional Classification Results](Functional-Classifications#functional-classification-results)
 
-You can sort columns by left-clicking on them, as well as resize and reorder the columns.
-
-You can limit information shown in the [charts](#charts) by highlighting specific rows using `Shift + Left Click` and `Ctrl + Left Click`. The `Draw Selected Items` box must also be checked in the [toggles](#toggles-panel) panel.
-
-It is not possible to export selected rows from the results table at this time, however it is possible to [export an entire analysis into a tab-delimited file](#exporting-analyses).
+Columns can be sorted by left-clicking on headers. Column widths may be resized, and column order, left to right, may be rearranged.
 
 Charts
 ------
