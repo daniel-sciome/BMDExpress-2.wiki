@@ -43,4 +43,4 @@ Next, select the type of log transformation your data was prepared with.
 
 Once the file(s) are loaded into the program, they will be viewable in the main window. You can switch between expression data files using the data tree on the left side of the main window.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
