@@ -50,9 +50,7 @@ By right-clicking on an individual analysis, you can choose to `Rename`, `Remove
 
 ### Exporting Analyses
 
-Right-click on an individual data set, then click `Export` to export the analysis to a tab-separated text file.
-
-You may also batch-export multiple analyses by multi-selecting analyses, then `Right-click` and choose `Export`.
+Right-click on an individual data set, then click `Export` to export the analysis to a tab-separated text file. Batch-export multiple analyses by multi-selecting analyses, then `Right-click` and choose `Export`.
 
 ### Spreadsheet View
 
