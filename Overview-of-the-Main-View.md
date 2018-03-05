@@ -80,11 +80,9 @@ Toggles Panel
 Visualizations Panel
 --------------------
 
--   **+ or - &lt;– Add/Remove dataset in visualizations:** Brings up a dialog where you can select additional datasets to display simultaneously in the [charts panel](#charts).
+-   **Create Your Own Chart:** Brings up a workflow that enables creation of a user-defined chart. 5 chart types are available, with the user choosing axes from available columns in the table view, as appropriate. After completion of the workflow, the user-defined chart appears in the [charts panel](#charts).
 
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-visualizations.png)
-
--   **Select Graph View:** Shows [additional visualizations](#charts) based on analysis type.
+-   **Select Chart View:** Shows [additional visualizations](#charts) based on analysis type.
 
 Filters Panel
 -------------
