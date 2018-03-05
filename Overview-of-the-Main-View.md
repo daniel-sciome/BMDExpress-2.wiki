@@ -22,11 +22,11 @@ Main Toolbar
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-tool-menu.png)
 
--   [**Prefilter**](Statistical-Prefiltering)
--   [**Benchmark Dose Analysis**](Benchmark-Dose-Analysis)
--   [**Gene Ontology Analysis**](Functional-Classifications)
--   [**Signaling Pathway Analysis**](Functional-Classifications)
--   [**Defined Category Analysis**](Functional-Classifications#defined-category-analysis)
+-   **Prefilter** [Reduce the number of data items for BMD computation, based on statistical significance of a response to increasing dose.](Statistical-Prefiltering)
+-   **Benchmark Dose Analysis** [Configure and execute benchmark dose computation.](Benchmark-Dose-Analysis)
+-   **Gene Ontology Analysis** [Configure and execute functional classification based on GO terms.](Functional-Classifications)
+-   **Signaling Pathway Analysis** [Configure and execute functional classification based on Reactome categories.](Functional-Classifications)
+-   **Defined Category Analysis** [Configure and execute functional classification based on user-defined gene categories.](Functional-Classifications#defined-category-analysis)
 
 ### Help
 
