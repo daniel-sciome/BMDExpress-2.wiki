@@ -9,14 +9,14 @@ Main Toolbar
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-file-menu.png)
 
--   **Open Project:** Opens a dialog that allows you to choose an existing `.bm2` file.
+-   **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
     -   The project file format for BMDExpress 2.2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2.2 by using the “*Import BMD file function*” described below.
--   **Import Expression Data:** [Opens a dialog that allows you to select data to be imported into the current project.](How-to-Use-the-Application#import-dose-response-data)
+-   **Import Expression Data:** [Opens a dialog for choosing data to be imported into the current project.](How-to-Use-the-Application#import-dose-response-data)
 -   **Import BMD File:** Imports a `.bmd` file (project file format from the previous version of BMDExpress).
 -   **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](Overview-of-the-Main-View/_edit#exporting-analyses)
 -   **Save Project As:** Saves the current project under a different name.
 -   **Close Project:** Closes the current project without exiting the program.
--   **Update Annotations:** Opens a dialog that allows you to [update the annotation files](How-to-Use-the-Application#update-annotations) used to parse raw data into Entrez Gene IDs.
+-   **Update Annotations:** Opens a dialog for [updating the annotation files](How-to-Use-the-Application#update-annotations) used to parse imported data into Entrez Gene IDs.
 
 ### Tools
 
@@ -40,13 +40,13 @@ Main Toolbar
 Data Selection Area
 ---------
 
-The *Data Selection Area* is used to navigate between the various analyses that have been performed in the current project. The dropdown is for choosing among the different data views; imported data, filtered data, benchmark analyses, and categorical analyses. Within a data view, ticking boxes next to the experiment name causes the charts and results table to update, displaying the selected data set(s). Metadata for the highlighted row in the experiment list is displayed in the metadata panel at the bottom left.
+The *Data Selection Area* is used to navigate among the various analyses that have been performed in the current project. The dropdown is for choosing a data view; imported data, filtered data, benchmark analyses, and categorical analyses. Within a data view, ticking boxes next to the experiment name causes the charts and results table to update, displaying the selected data set(s). Metadata for the highlighted row in the experiment list is displayed in the metadata panel at the bottom left.
 
 ### Data Selection Area Additional Functions
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-export.png)
 
-By right-clicking on an individual analysis, you can choose to `Rename` or `Remove` the analysis.
+By right-clicking on an individual analysis, you can choose to `Rename`, `Remove`, or `export` the analysis.
 
 ### Exporting Analyses
 
@@ -56,11 +56,11 @@ You may also batch-export multiple analyses by multi-selecting analyses, then `R
 
 ### Spreadsheet View
 
-Right-click on an individual data set in either [One-way ANOVA](One-way-ANOVA), [Williams Trend](Wil), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications) sections, and select `Spreadsheet View`.
+Right-click on an individual data set in either [One-way ANOVA](One-way-ANOVA), [Williams Trend](Williams-Trend), [Oriogen](Oriogen), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications) sections, and select `Spreadsheet View`.
 
-A new window will popup with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. From this view you can click the `+ <-- Add/Remove dataset in visualizations` button and select additional data sets to view in that same popup. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed should not be affected by any other actions in the main window.
+A new window will appear with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. From this view you can click the `+ <-- Add/Remove dataset in visualizations` button and select additional data sets to view in that same popup. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed should not be affected by any other actions in the main window.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-spreadsheet-view.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-spreadsheet-view.png)
 
 Metadata Panel
 --------------
@@ -71,9 +71,8 @@ Toggles Panel
 -------------
 
 -   **Total Items:** The total number of rows in the currently selected analysis. When filters are applied, this will update to show *visible rows*/*total rows*.
--   **Selected Items:** Displays the current number of highlighted rows in the [results table](Overview-of-the-Main-View#results-table).
 -   **Apply Filter:** Turns filters on or off that are controlled with the [filter panel to the right](#filters-panel). If the panel is not visible, then click the `Show Filter` button.
--   **Draw Selected Items:** When box is checked, only data from the highlighted rows in the [results table](#results-table) will be shown in the charts.
+-   **Mark Data:** When clicked, a search window appears, enabling text searching of GO terms, or Reactome categories. Data visible in the charts and table views is filtered according the search results.
 -   **Hide/Show Filter:** Hides and shows the [filter panel](#filters-panel) on the right side of the window.
 -   **Hide/Show Table:** Hides and shows the [results table](#results-table) at the bottom of the window.
 -   **Hide/Show Charts:** Hides and shows the [charts](#charts) in the center of the window.
