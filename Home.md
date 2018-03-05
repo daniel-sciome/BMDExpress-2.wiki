@@ -1,17 +1,17 @@
 Introduction
 ============
 
-BMDExpress 2 is a desktop application that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the doseiresponse curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
+BMDExpress 2.2 is a desktop application that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the dose-response curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
 
-[Example BMDExpress 2 expression data file](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
+[Example BMDExpress 2.2 expression data file](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt)
 
-[Example BMDExpress 2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20BMDExpress2%20Project.bm2)
+[Example BMDExpress 2.2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20BMDExpress2%20Project.bm2)
 
 Basic Workflow
 --------------
 [Quickstart video](https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-![](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmdx2-2_workflow.png)
+![](https://github.com/daniel-sciome/BMDExpress-2/blob/master/media/workflow.png)
 
 [Before working with data, verify that necessary gene annotations are present, and up to date.](How-to-Use-the-Application#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 2 GitHub site. Before importing data, annotations must be present locally.
 
