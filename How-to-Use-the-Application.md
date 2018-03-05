@@ -10,7 +10,7 @@ Update Annotations
 
 [Video tutorial demonstrating how to update annotations](https://www.youtube.com/watch?v=z1nf2GX93uk&index=3&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click 'File > Update Annotations')
+Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click `File > Update Annotations`)
 
 ![](https://github.com/daniel-sciome/BMDExpress-2/blob/master/media/select-update-annotations.png)
 
