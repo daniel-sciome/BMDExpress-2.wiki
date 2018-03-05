@@ -22,7 +22,7 @@ Main Toolbar
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-tool-menu.png)
 
--   [**One-way Anova**](One-way-ANOVA)
+-   [**Prefilter**](Statistical-Prefiltering)
 -   [**Benchmark Dose Analysis**](Benchmark-Dose-Analysis)
 -   [**Gene Ontology Analysis**](Functional-Classifications)
 -   [**Signaling Pathway Analysis**](Functional-Classifications)
@@ -37,10 +37,10 @@ Main Toolbar
 -   **About:** [A popup containing general information about the software.](https://github.com/auerbachs/BMDExpress-2.0)
 -   **License:** [A popup containing all license information regarding this software.](https://github.com/auerbachs/BMDExpress-2.0)
 
-Data Tree
+Data Selection Area
 ---------
 
-The *Data Tree* is used to navigate between the various analyses that have been performed in the current project. As you select different analyses, the main view of the window will update to display the selected data.
+The *Data Selection Area* is used to navigate between the various analyses that have been performed in the current project. The dropdown is for choosing among the different data views; imported data, filtered data, benchmark analyses, and categorical analyses. Within a data view, ticking boxes next to the experiment name causes the charts and results table to update, displaying the selected data set(s). Metadata for the highlighted row in the experiment list is displayed in the metadata panel at the bottom left.
 
 ### Data Tree Additional Functions
 
