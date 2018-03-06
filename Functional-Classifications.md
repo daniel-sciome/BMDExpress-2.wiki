@@ -23,7 +23,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 -   `Tools > Signaling Pathway Analysis`
 -   `Tools > Defined Category Analysis`
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-fc.png)
+![](https://github.com/daniel-sciome/BMDExpress-2/blob/master/media/select-fc.png)
 
 ### Functional Classification Options
 
