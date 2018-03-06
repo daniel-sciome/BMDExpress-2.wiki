@@ -6,11 +6,11 @@ The number of probe sets contained within a given genomics platform is typically
 
 After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'Oriogen' from the 'Tools' menu.
 
-![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/select-anova.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.2/blob/master/media/select-anova.png)
 
 Configure statistical filter and Fold Change options. Click 'Start'.
 
-![](https://github.com/auerbachs/BMDExpress-2.2/blob/master/media/popup-anova-parameters.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.2/blob/master/media/popup-anova-parameters.png)
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
