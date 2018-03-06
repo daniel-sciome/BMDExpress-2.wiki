@@ -58,9 +58,9 @@ Results are tabulated in the results table. Output consists of:
 
 At the top of the main panel, there is a set of [toggles](Overview-of-the-Main-View#toggles-panel) that control various aspects of the ANOVA analysis results view.
 
-### One-way ANOVA Visualizations
+### Statistical Filtering Visualizations
 
-The default visualizations are:
+The default visualizations for statistical filters are:
 
 -   Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value*
 
