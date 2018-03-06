@@ -189,6 +189,7 @@ Additional visualizations are available by making a selection in the `Select Gra
 
 These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
+There is a filter available for every column in the BMD results table. Some particularly useful ones are:
 -   **Best BMD:** Filter by best BMD
 -   **Best BMD/BMDL:** Filter by BMD/BMDL ratio
 -   **Best BMDL:** Filter by best BMDL
