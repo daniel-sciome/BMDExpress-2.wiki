@@ -8,10 +8,6 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-anova.png)
 
-Configure statistical filter and Fold Change options. Click 'Start'.
-
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
-
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
 ### One-Way ANOVA / Williams Trend Test Options
@@ -19,6 +15,10 @@ Configure statistical filter and Fold Change options. Click 'Start'.
 -   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+
+Configure statistical filter and Fold Change options. Click 'Start'.
+
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
 
 ### Oriogen Options
 
