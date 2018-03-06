@@ -6,11 +6,11 @@ The number of probe sets contained within a given genomics platform is typically
 
 After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'Oriogen' from the 'Tools' menu.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.2/blob/master/media/select-anova.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-anova.png)
 
 Configure statistical filter and Fold Change options. Click 'Start'.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.2/blob/master/media/popup-anova-parameters.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
@@ -51,7 +51,7 @@ Results are tabulated in the results table. Output consists of:
 -   **Max Fold Change Value:** Maximum value for all fold change dose levels.
 -   **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-anova-complete.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-anova-complete.png)
 
 At the top of the main panel, there is a set of [toggles](Overview-of-the-Main-View#toggles-panel) that control various aspects of the ANOVA analysis results view.
 
@@ -63,25 +63,25 @@ The default visualizations are:
 
 -   Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value*
 
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/mfc--log10-adjusted-p-value.png)
+    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/mfc--log10-adjusted-p-value.png)
 -   Max Fold Change Vs. *-log<sub>10</sub> Unadjusted *P*-value*
 
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/mfc--log10-unadjusted-p-value.png)
+    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/mfc--log10-unadjusted-p-value.png)
 
 There are more visualizations available after clicking on `Select Graph View` dropdown list:
 
 -   **Unadjusted P-Value Histogram**
 
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/unadjusted-p-value-histogram.png)
+    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/unadjusted-p-value-histogram.png)
 -   **Adjusted P-Value Histogram**
 
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/adjusted-p-value-histogram.png)
+    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/adjusted-p-value-histogram.png)
 -   **Best Fold Change Histogram**
 
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-histogram.png)
+    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-histogram.png)
 -   **Best Fold Change (Unsigned) Histogram**
 
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-unsigned-histogram.png)
+    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-unsigned-histogram.png)
 
 ### One-way ANOVA Filters
 
