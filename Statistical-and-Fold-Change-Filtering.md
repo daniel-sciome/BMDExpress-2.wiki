@@ -88,11 +88,14 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
--   **Adjusted P-Value:** Filter by adjusted (Benjamini-Hochberg) P-value from the ANOVA
--   **F-Value:** Filter by F-value
--   **Gene ID:** Filter by gene ID.
--   **Gene Symbol:** Filter by gene symbol.
--   **Max Fold Change:** Filter by max fold change value.
--   **Max Fold Change Unsigned:** Filter by max fold change unsigned value
--   **Probe ID:** Filter by probe/probe set ID.
--   **Unadjusted P-Value:** Filter by unadjusted P-value from the ANOVA
+-   **Adjusted P-Value**
+-   **Df1**
+-   **Df2**
+-   **F-Value**
+-   **FC Dose Level _n_**
+-   **Gene ID**
+-   **Gene Symbol**
+-   **Max Fold Change**
+-   **Max Fold Change Unsigned**
+-   **Probe ID**
+-   **Unadjusted P-Value**
