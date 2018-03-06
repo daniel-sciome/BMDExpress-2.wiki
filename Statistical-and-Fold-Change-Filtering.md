@@ -84,7 +84,7 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
     ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-unsigned-histogram.png)
 
-### Statistical Filter Data Range Filters
+### Statistical Filter Visualization Filters
 
 These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
