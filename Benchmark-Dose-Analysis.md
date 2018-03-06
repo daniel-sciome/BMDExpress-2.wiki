@@ -183,20 +183,7 @@ The default visualizations are:
 
     ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmd-histogram.png)
 
-There are more visualizations available after clicking on `Select Graph View` dropdown list:
-
--   **BMDL Histogram**
-
-    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmdl-histogram.png)
--   **BMDU Histogram**
-
-    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmdu-histogram.png)
--   **Fit P-Value Histogram**
-
-    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/bmd-charts/best-fit-p-value-histogram.png)
--   **Log Likelihood Histogram**
-
-    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/bmd-charts/best-fit-log-likelihood-histogram.png)
+Additional visualizations are available by making a selection in the `Select Graph View` dropdown list.
 
 ### Benchmark Dose Analysis Filters
 
