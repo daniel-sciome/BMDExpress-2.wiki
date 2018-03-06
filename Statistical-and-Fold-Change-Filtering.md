@@ -22,9 +22,9 @@ Configure statistical filter and Fold Change options. Click 'Start'.
 
 ### Oriogen Options
 
--   **P-Value Cutoff:** _**blah-blah**_
--   **Number of Initial Bootstrap Samples:** _**blah-blah**_
--   **Shrinkage Adjustment Percentile:** _**blah-blah**_
+-   **P-Value Cutoff:** blah-blah
+-   **Number of Initial Bootstrap Samples:** blah-blah
+-   **Shrinkage Adjustment Percentile:** blah-blah
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
