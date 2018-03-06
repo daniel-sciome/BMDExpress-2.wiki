@@ -76,25 +76,13 @@ Defined category analyses require two tab-delimited input files from the user:
 
 ### Functional Classification Results
 
-[A video tutorial that describes the functional classification results in more detail can be found at this link.](https://www.youtube.com/watch?v=p8BtfpGqaCA&index=6&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+[Video tutorial describing functional classification results in detail](https://www.youtube.com/watch?v=2SJaGNVzQ-8&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=11)
 
 The tabular output from functional classification analysis consists of an identifier together with selected descriptors and summary values for each of the categories.
 
-The first few columns differ slightly based on the type of functional classification that was run.
-
--   Gene Ontology Analysis
-    -   **GO Accession:** GO category identifier. May be double-clicked to open a webpage to the GO website for the chosen category.
-    -   **GO Level:** The level in the hierarchy of the specific GO category.
-    -   **GO Term Name:** Official name of the GO category.
--   Signaling Pathway Analysis
-    -   **Pathway ID:** Unique pathway identifier. May be double-clicked to open a webpage describing the chosen pathway.
-    -   **Pathway Name:** Official name of the pathway.
--   Defined Category
-    -   **Category ID:** User-defined unique category identifier.
-    -   **Category Name:** User-defined unique category name.
-
-All other columns listed should be the same for all types of functional classification.
-
+-   **GO/Pathway/Gene Set ID:** Category identifier. In the case of GO ID, may be double-clicked to open the corresponding AmiGO web page for the chosen category.
+-   **GO Level:** The level in the hierarchy of the specific GO category.
+-   **GO/Pathway/Gene Set Name:** Name of the GO category, Reactome pathway, or user-defined gene set name.
 -   **All Genes (Expression Data):** Total number of genes in the loaded "Expression Data" that are on the selected array and that have been assigned to the category/pathway. Note: It is sometimes the case that the end user will perform a statistical filter outside of BMDExpress and then only load the "Expression Data" for those probes/features that pass the filter. This column is meant to reflect the category gene counts of the filtered data loaded by the user. 
 -   **All Genes (Platform):** Total number of genes on the selected array that have been assigned to the category/pathway.
 -   **Input Genes:** Total number of genes that passed the pre-filter (e.g. ANOVA) and BMD analyses that were assigned to the category and included in Functional Classification analysis.
