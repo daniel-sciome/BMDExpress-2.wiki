@@ -195,40 +195,27 @@ The tabular output from functional classification analysis consists of an identi
 -   **Percent Genes With Overall Direction Down:**
 -   **Percent Genes With Overall Direction Conflict:**
 
-
-
 ### Functional Classification Visualizations
 
-The default visualizations are:
-
-**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the checkbox "Show all graph nodes" to visual all data points.**
+Default visualizations are:
 
 -   **BMD Median Accumulation Plot:** A data point represents the number of probes that have BMD &lt;= the corresponding value on the horizontal axis.
 
     ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-accumulation-plot.png)
 
--   **BMD Median Vs. Negative Log of Fisher’s Two-Tailed p-value:** The bubble size represents percentage of genes in a gene set that pass all filters. 
-
-    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs--log-fishers-two-tail.png)
-
 -   **BMD Median Vs. BMDL Median:** 
 
     ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs-bmdl-median.png)
 
--   **BMDU Median Vs. BMD Median:**
+Additional visualizations are available by clicking on `Select Chart View` dropdown list:
 
-    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/fc-charts/bmdu-median-vs-bmd-median.png)
-
--   **BMDU Median Vs. BMDL Median:**
-
-    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/fc-charts/bmdu-median-vs-bmdl-median.png)
-
-There are more visualizations available after clicking on `Select Graph View` dropdown list:
-
--   **Box and Whisker**
+-   **Range Plot**
 
     ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/fc-charts/box-and-whisker.png)
-    -   Range Plot
+
+-   **Bubble Chart:** BMD Median Vs. Negative Log of Fisher’s Two-Tailed p-value. The bubble size represents percentage of genes in a gene set that pass all filters. 
+
+    ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs--log-fishers-two-tail.png)
 
 -   **BMD and BMDL Bar Charts**
 
