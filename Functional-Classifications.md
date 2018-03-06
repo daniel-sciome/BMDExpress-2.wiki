@@ -60,8 +60,6 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 ### Defined Category Analysis
 
-[A video tutorial demonstrating how to set up a defined category analysis can be found at this link.](https://www.youtube.com/watch?v=B-C3Z4PV_gg&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=7)
-
 The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
 
 Defined category analyses require two tab-delimited input files from the user:
