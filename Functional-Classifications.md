@@ -27,7 +27,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 ### Functional Classification Options
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-fc-go.png)
+![](https://github.com/daniel-sciome/BMDExpress-2/blob/master/media/popup-fc-go.png)
 
 > **Note:** Gene Ontology is shown here, but Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
 
