@@ -84,14 +84,14 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
     ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-unsigned-histogram.png)
 
-### One-way ANOVA Filters
+### Statistical Filter Data Range Filters
 
 These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
 -   **Adjusted P-Value**
--   **Df1**
--   **Df2**
--   **F-Value**
+-   **Df1** (ANOVA only)
+-   **Df2** (ANOVA only)
+-   **F-Value** (ANOVA only)
 -   **FC Dose Level _n_**
 -   **Gene ID**
 -   **Gene Symbol**
