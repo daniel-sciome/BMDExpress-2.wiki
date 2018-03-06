@@ -79,7 +79,7 @@ After selecting and checking the appropriate data, models, parameters and other 
 
 ### Benchmark Dose Results
 
-[A video tutorial that goes into Benchmark Dose Analysis results can be found at this link.](https://www.youtube.com/watch?v=aCrx5_xfAoc&index=10&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+[Video tutorial describing Benchmark Dose Analysis results](https://www.youtube.com/watch?v=22pHEniAbKo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=9)
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-bmd-results.png)
 
@@ -101,6 +101,8 @@ For each model that is selected in the [options](#benchmark-dose-data-options), 
 -   **BMD/BMDL:** Ratio of the BMD to the BMDL for gene/probe set
 -   **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected in the BMD analysis set up. "0" indicates the Hill model was not flagged
 - For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow the user to recapitulate the model equations.
+- There is also a corresponding set of columns for the "Best" fit model.
+-   **FC Dose Level _n_:** Fold change at dose _n_.
 - For a more detailed definition of terms please refer to the [EPA BMDS User Guide](https://www.epa.gov/sites/production/files/2015-11/documents/bmds_manual.pdf)
 
 #### Curve Viewer
