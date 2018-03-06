@@ -78,6 +78,7 @@ Defined category analyses require two tab-delimited input files from the user:
 
 The tabular output from functional classification analysis consists of an identifier together with selected descriptors and summary values for each of the categories.
 
+-   **Analysis:** When multiple selections have been made in the Data Selection Area, the Analysis column contains the experiment's name as displayed in the Data Selection Area.
 -   **GO/Pathway/Gene Set ID:** Category identifier. In the case of GO ID, may be double-clicked to open the corresponding AmiGO web page for the chosen category.
 -   **GO Level:** The level in the hierarchy of the specific GO category.
 -   **GO/Pathway/Gene Set Name:** Name of the GO category, Reactome pathway, or user-defined gene set name.
