@@ -7,8 +7,6 @@ Benchmark dose analysis consists of fitting dose-response data to a collection o
 
 [Document describing model inputs and outputs, and of the best model selection work flow](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/BMDExpress2-%20running%20BMDS%20models.pdf)
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-bmd.png)
-
 ### Benchmark Dose Data Options
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-bmd.png)
