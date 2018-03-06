@@ -1,9 +1,9 @@
 Benchmark Dose Analysis
 -----------------------
 
-Benchmark dose analysis consists of fitting dose-response data to a collection of statistical models followed by choosing the model that best describes the data without having too much complexity. To perform BMD computations, select complete or filtered data set(s) from the *Data Tree*, and click `Tools > Benchmark Dose Analysis`. [A video tutorial that goes into Benchmark Dose Analysis set up can be found at this link.](https://youtu.be/2YiKpuXXeTI) 
+Benchmark dose analysis consists of fitting dose-response data to a collection of parameterized equations (models), followed by choosing the model that best describes the data while minimizing complexity. To perform BMD computations, select complete or filtered data set(s) from the *Data Selection Area*, and click `Tools > Benchmark Dose Analysis`. [Video tutorial describing Benchmark Dose Analysis setup](https://www.youtube.com/watch?v=Ke-Bri5b2Rc&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=8) 
 
-[A detailed description of the model inputs and outputs and of the best model selection work flow can be found at this link.](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/BMDExpress2-%20running%20BMDS%20models.pdf)
+[A detailed description of the model inputs and outputs and of the best model selection work flow](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/BMDExpress2-%20running%20BMDS%20models.pdf)
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-bmd.png)
 
