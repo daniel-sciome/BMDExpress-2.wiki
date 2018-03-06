@@ -16,7 +16,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
-Configure statistical filter and Fold Change options. Click 'Start'.
+Configure ANOVA/Williams and Fold Change options. Click 'Start'.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
 
@@ -28,6 +28,9 @@ Configure statistical filter and Fold Change options. Click 'Start'.
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
+Configure Oriogen and Fold Change options. Click 'Start'.
+
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-oriogen-parameters.png)
 #### Fold Change Parameters
 
 -   **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
