@@ -171,8 +171,6 @@ Finally, you can open a *Print* dialog and save the image to a .PDF. Support for
 
 ### Benchmark Dose Visualizations
 
-**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the checkbox "Show all graph nodes" to visual all data points.**
-
 The default visualizations are:
 
 -   **BMDS Model Counts**
