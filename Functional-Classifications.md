@@ -1,11 +1,9 @@
 Functional Classifications
 --------------------------
 
-[A video tutorial demonstrating how to setup a Gene Ontology Analysis can be found at this link.](https://www.youtube.com/watch?v=IOovpttm1Go&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=9)
+[Video tutorial demonstrating how to perform Functional Classification Analysis]https://www.youtube.com/watch?v=bsBQftLUWZs&index=10&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&t=0s)
 
-[A video tutorial demonstrating how to setup a Signaling Pathway Analysis can be found at this link.](https://www.youtube.com/watch?v=pSr712_uGgU&index=8&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
-
-The benchmark dose (BMD) values are used as input for defined category analysis. Probeset identifiers are merged based on their NCBI Entrez Gene identifiers. When two or more probesets are associated with a single gene, the BMDs are averaged to obtain a single value corresponding to the Entrez ID. The Entrez IDs are then matched to various functional classifications. Included by default in BMDExpress 2 are:
+Benchmark dose (BMD) values are used as input for defined category analysis. Probeset identifiers are merged based on their NCBI Entrez Gene identifiers. When two or more probesets are associated with a single gene, the BMDs are averaged to obtain a single value corresponding to the Entrez ID. The Entrez IDs are then matched to various functional classifications. Included by default in BMDExpress 2.2 are:
 
 -   [Gene Ontology](http://www.geneontology.org/)
     -   Universal
@@ -19,7 +17,7 @@ The benchmark dose (BMD) values are used as input for defined category analysis.
 
 Summary values representing the central tendencies and associated variability of the BMDs and benchmark dose lower confidence limits (BMDL) for the genes in each category are calculated.
 
-Choose the desired BMD result set(s) from the Data Tree, and select either:
+Choose the desired BMD result set(s) in the Data Selection Area, and select either:
 
 -   `Tools > Gene Ontology Analysis`
 -   `Tools > Signaling Pathway Analysis`
