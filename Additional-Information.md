@@ -310,4 +310,6 @@ Citations
 
 [3] Thomas, R.S., et al., A method to integrate benchmark dose estimates with genomic data to assess the functional effects of chemical exposure. Toxicol Sci, 2007 98(1) pp. 240-8.
 
-[4] Peddada S1, Harris S, Zajd J, and Harvey E., ORIOGEN: order restricted inference for ordered gene expression data. Bioinformatics. 2005 21(20) pp. 3933-4.
+[4] Williams DA. A test for differences between treatment means when several dose levels are compared with a zero dose control. Biometrics. 1971 27(1) pp. 103-117. 
+
+[5] Peddada S, Harris S, Zajd J, and Harvey E., ORIOGEN: order restricted inference for ordered gene expression data. Bioinformatics. 2005 21(20) pp. 3933-4.
