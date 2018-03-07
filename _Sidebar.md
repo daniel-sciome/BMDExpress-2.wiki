@@ -18,16 +18,17 @@
 * [[How to Use the Application]]
     - [Update Annotations](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/How-to-Use-the-Application/#update-annotations)
     - [Import Dose-Response Data](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/How-to-Use-the-Application/#import-dose-response-data)
-* [[Statistical and Fold Change Filtering]]
-    - [One-way ANOVA Options](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Statistical-and-Fold-Change-Filtering/#one-way-anova-options)
-    - [One-way ANOVA Results](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/One-way-ANOVA-and-Fold-Change-Filtering/#one-way-anova-results)
-    - [One-way ANOVA Visualizations](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/One-way-ANOVA-and-Fold-Change-Filtering/#one-way-anova-visualizations)
+* [[Prefilter: Statistical and Fold Change Filtering]]
+    - [One-Way ANOVA / Williams Trend Test Options](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#one-way-anova--williams-trend-test-options)
+    - [Oriogen Options](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#oriogen-options)
+    - [Data Filtering Results](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#data-filtering-results)
+    - [Statistical Filtering Visualizations](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#statistical-filtering-visualizations)
     - [One-way ANOVA Filters](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/One-way-ANOVA-and-Fold-Change-Filtering/#one-way-anova-filters)
 * [[Benchmark Dose Analysis]]
     - [Benchmark Dose Data Options](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options)
     - [Benchmark Dose Results](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-results)
     - [Benchmark Dose Visualizations](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
-    - [Benchmark Dose Analysis Filters](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-analysis-filters)
+    - [Statistical Filter Visualization Filters](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#statistical-filter-visualization-filters)
 * [[Functional Classifications]]
     - [Functional Classification Options](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-options)
     - [Defined Category Analysis](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Functional-Classifications#defined-category-analysis)
