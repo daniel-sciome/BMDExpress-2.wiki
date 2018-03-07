@@ -12,8 +12,8 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 
 ### One-Way ANOVA / Williams Trend Test Options
 
--   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
--   **Multiple Testing Correction:** False discovery rate correction.[2]
+-   **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
+-   **Multiple Testing Correction:** False discovery rate correction applied to the selected *p*-value.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
 Configure ANOVA/Williams and Fold Change options. Click 'Start'.
