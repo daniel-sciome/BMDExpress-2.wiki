@@ -1,6 +1,6 @@
 [Video tutorial demonstrating how to setup statistical filtering](https://www.youtube.com/watch?v=YmzF4rXagzo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=6)
 
-ANOVA, Williams trend [4], Oriogen [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without filtering beforehand. We recommend filtering to reduce noise and modeling run time.
+ANOVA, Williams trend [4], Oriogen (Order Restricted Inference for Ordered Gene Expression) [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without filtering beforehand. We recommend filtering to reduce noise and modeling run time.
 
 The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams trend test (parametric trend test) [4], and Oriogen (non-parametric trend test)[5] are provided.
 
@@ -23,9 +23,9 @@ Configure ANOVA/Williams and Fold Change options. Click 'Start'.
 ### Oriogen Options
 
 -   **P-Value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
--   **Number of Initial Bootstrap Samples:** blah-blah
--   **Number of Maximum Bootstrap Samples:** blah-blah
--   **Shrinkage Adjustment Percentile:** blah-blah
+-   **Number of Initial Bootstrap Samples:** Oriogen uses an adaptive bootstrap p-value computation to maximize computational efficiency. This setting reflects the minimum number of bootstrap samples used to compute the p-value for all the probes
+-   **Number of Maximum Bootstrap Samples:** Maximum number of bootstrap samples used to compute the p-values for all the probes
+-   **Shrinkage Adjustment Percentile:** Used to control for false positives that can be identified when probes exhibit minimal variability. Default is set to 5.0, which reflects 5th percentile standard deviation of all probes in the data set. As the parameter fewer probes are likely to pass the filter. 
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
@@ -55,7 +55,7 @@ Results are tabulated in the results table. Output consists of:
 -   **Max Fold Change Value:** Maximum value for all fold change dose levels.
 -   **Max Fold Change Value Unsigned:** Absolute value of the Maximum value for all fold change dose levels.
 -   **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
--   **Profile:** Pattern of response observed in the data over the different dose groups. "U" indicates up-regulation, and D indicates down-regulation. (Oriogen only)
+-   **Profile:** Pattern of response observed in the data over the different dose groups. "U" indicates up-regulation, and "D" indicates down-regulation. Each dose is compared to the previous dose. FOr example if you run a 4 dose study including "0" dose the profile of UUD indicates that the probe trend increased for the first 2 positive dose levels and decreased at the 3rd (Oriogen only)
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-anova-complete.png)
 
