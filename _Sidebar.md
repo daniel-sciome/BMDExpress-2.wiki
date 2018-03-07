@@ -6,7 +6,7 @@
         + [File](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#file)
         + [Tools](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#tools)
         + [Help](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#help)
-    - [Data Tree](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#data-tree)
+    - [Data Selection Area](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#data-selection-area)
         + [Exporting Analyses](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#exporting-analyses)
         + [Spreadsheet View](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#spreadsheet-view)
     - [Metadata Panel](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Overview-of-the-Main-View#metadata-panel)
