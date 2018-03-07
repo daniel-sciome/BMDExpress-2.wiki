@@ -10,7 +10,7 @@ Main Toolbar
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-file-menu.png)
 
 -   **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
-    -   The project file format for BMDExpress 2.2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2.2 by using the “*Import BMD file function*” described below.
+    -   The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import BMD file function*” described below.
 -   **Import Expression Data:** [Opens a dialog for choosing data to be imported into the current project.](How-to-Use-the-Application#import-dose-response-data)
 -   **Import > JSON file:** Imports a `.JSON` project file (project file format from the previous version of BMDExpress).
 -   **Import > Expression Data:** Opens a dialog for choosing data to be imported into the current project.
