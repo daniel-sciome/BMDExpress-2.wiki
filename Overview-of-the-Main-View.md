@@ -15,7 +15,7 @@ Main Toolbar
 -   **Import > JSON file:** Imports a `.JSON` project file (project file format from the previous version of BMDExpress).
 -   **Import > Expression Data:** Opens a dialog for choosing data to be imported into the current project.
 -   **Import > Expression Data:** Imports a `.bmd` project file (project file format from the previous version of BMDExpress).
--   **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](Overview-of-the-Main-View/_edit#exporting-analyses)
+-   **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](Overview-of-the-Main-View/exporting-analyses)
 -   **Save Project As:** Saves the current project under a different name.
 -   **Close Project:** Closes the current project without exiting the program.
 -   **Update Annotations:** Opens a dialog for [updating the annotation files](How-to-Use-the-Application#update-annotations) used to parse imported data into Entrez Gene IDs.
