@@ -1,6 +1,6 @@
 [Video tutorial demonstrating how to setup statistical filtering](https://www.youtube.com/watch?v=YmzF4rXagzo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=6)
 
-ANOVA, Williams trend, Oriogen, and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded withoutfiltering beforehand. We recommend filtering to reduce noise and modeling run time.
+ANOVA, Williams trend, Oriogen [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded withoutfiltering beforehand. We recommend filtering to reduce noise and modeling run time.
 
 The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams trend test (parametric trend test), and Oriogen (non-parametric trend test)are provided.
 
