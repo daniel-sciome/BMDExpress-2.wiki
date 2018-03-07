@@ -22,8 +22,7 @@
     - [One-Way ANOVA / Williams Trend Test Options](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#one-way-anova--williams-trend-test-options)
     - [Oriogen Options](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#oriogen-options)
     - [Data Filtering Results](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#data-filtering-results)
-    - [Statistical Filtering Visualizations](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#statistical-filtering-visualizations)
-    - [One-way ANOVA Filters](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/One-way-ANOVA-and-Fold-Change-Filtering/#one-way-anova-filters)
+    - [Statistical Filtering Visualization Filters](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#statistical-filtering-visualizations)
 * [[Benchmark Dose Analysis]]
     - [Benchmark Dose Data Options](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options)
     - [Benchmark Dose Results](https://github.com/daniel-sciome/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-results)
