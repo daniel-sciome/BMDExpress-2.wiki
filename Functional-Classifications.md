@@ -49,6 +49,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 -   **Remove genes with BMDU/BMD &gt;*(default 20)*:** Filter based on the degree of uncertainty in the upper bound of the BMD estimate .
 -   **Remove genes with BMDU/BMDL &gt;*(default 40)*:** Filter based on the overall degree of uncertainty in the BMD estimate.
 -   **Remove genes with BMD values &gt; N fold below the lowest positive dose *(default 10)*:** Filter out unrealistically small BMDs.
+-   **Remove genes with maximum fold change &gt *(default 10)*:** Allows for filtering of probes based on fold change if the prefilter was run at a lower threshold. 
 
 #### Feature (Probeset/Probe) to Gene Conversion
 
