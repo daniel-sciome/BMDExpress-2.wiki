@@ -121,11 +121,15 @@ Charts may be enlarged by clicking on the arrow icon in the upper right of the c
 
 Some charts have adjustable features (e.g., axis adjustment) that are found under the sprocket icon in the upper right of the chart.
 
-Data used to generate the chart can be downloaded by clicking on the download icon in the upper right of the visual.
+Data used to generate the chart can be downloaded by clicking on the download icon in the upper right of the chart.
 
-Charts characteristics (e.g., font type and size, colors) are adjustable by by right clicking on the plot
+Charts characteristics (e.g., font type and size, colors) are adjustable by by right clicking on the plot and selecting "Properties". 
 
-It is possible to label the features in select plots where the features represent genes or pathways. To do this select `Mark Data` and the "Select Gene Sets to Highlight" box open. First select whether your want to use GO terms or Reactome  from the drop down and then select how you would like to search your term and finally beginning typing in the search box. Due to indexing gene sets will begin to populate the list at which point you can select the one you want and the genes annotate to the selected set  (Prefilter or Benchmark Dose Analysis Section) or the selected gene set name (Functional Classification) will populate the lower box. Finally, click `Okay` and your plots will be labeled. Labels can be moved by clicking and dragging them in the visualization. 
+Charts can be exported in PNG or JPG format by right clicking on the chart and selecting "Export As" and then selecting the format of the image file.
+
+It is possible to label the features in select plots where the features represent genes or pathways. To do this select `Mark Data` and the "Select Gene Sets to Highlight" box open. First select whether your want to use GO terms or Reactome  from the drop down and then select how you would like to search your term and finally beginning typing in the search box. Gene set names will begin to populate the list at which point you can select the one you want and the genes annotate to the selected set  (Prefilter or Benchmark Dose Analysis Section) or the selected gene set name (Functional Classification) will populate the lower box. Finally, click `Okay` and your plots will be labeled. Labels can be moved by clicking and dragging them in the visualization. 
+
+When evaluating a Defined Category Analysis (you have provided your own gene set annotations) result in the Functional Classifications section is possible to label plots by entering the gene set names contained in "GO/Pathway/Gene Set Name" column in the results table directly into the "Select Gene Sets To Highlight" lower box and then clicking `Okay`.  
 
 Labeling features in a plot is also possible by holding the shift key and selecting the data point in the visualization. 
 
