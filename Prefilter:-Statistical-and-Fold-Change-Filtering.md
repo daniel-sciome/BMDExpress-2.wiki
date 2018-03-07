@@ -2,7 +2,7 @@
 
 ANOVA, Williams trend [4], Oriogen [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without filtering beforehand. We recommend filtering to reduce noise and modeling run time.
 
-The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams trend test (parametric trend test), and Oriogen (non-parametric trend test)are provided.
+The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams trend test (parametric trend test) [4], and Oriogen (non-parametric trend test)[5] are provided.
 
 After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'Oriogen' from the 'Tools' menu.
 
@@ -38,7 +38,7 @@ Configure Oriogen and Fold Change options. Click 'Start'.
 -   **Log Transformation:** Log base 2 transformation is the default for computing fold change, but base 10, *e* or no transformation are also available as options should they be appropriate to your data set. If your data is log transformed when it is loaded into BMDExpress then the "Log Transformation" box should be checked with the appropriate base selected.
 -   **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 
-### Data Filtering Results
+### Prefilter Results
 
 [Video tutorial describing data filtering results in detail](https://www.youtube.com/watch?v=YDOwjQtfLLc&index=7&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
@@ -47,21 +47,23 @@ Results are tabulated in the results table. Output consists of:
 -   **Probe ID:** Unique identifier for the probe/probe set in the row.
 -   **Genes:** List of genes included in unique probe/probe set.
 -   **Gene Symbols:** Gene symbols included in probe/probe set.
--   **Df1:** Between dose group degrees of freedom
--   **Df2:** Within dose group degrees of freedom
+-   **Df1:** Between dose group degrees of freedom (ANOVA only)
+-   **Df2:** Within dose group degrees of freedom (ANOVA only)
 -   **F-Value:** F-value from the one-way ANOVA. An F-value is defined as the variation between sample means / variation within the samples.
 -   **P-Value:** Nominal P-value from the ANOVA
 -   **Adjusted P-Value:** P-value following Benjamini-Hochberg correction
 -   **Max Fold Change Value:** Maximum value for all fold change dose levels.
+-   **Max Fold Change Value Unsigned:** Absolute value of the Maximum value for all fold change dose levels.
 -   **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
+-   **Profile:** Pattern of response observed in the data over the different dose groups. "U" indicates up-regulation, and D indicates down-regulation. (Oriogen only)
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-anova-complete.png)
 
 At the top of the main panel, there is a set of [toggles](Overview-of-the-Main-View#toggles-panel) that control various aspects of the ANOVA analysis results view.
 
-### Statistical Filtering Visualizations
+### Prefilter Visualizations
 
-The default visualizations for statistical filters are:
+The default visualizations are:
 
 -   Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value*
 
