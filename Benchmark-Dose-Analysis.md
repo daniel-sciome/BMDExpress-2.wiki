@@ -169,7 +169,7 @@ Inside the properties menu for the plot, there are a variety of parameters that 
     -   Series Outline Paint
     -   Series Outline Stroke
 
-Finally, you can open a *Print* dialog and save the image to a .PDF. Support for exporting images will be added in a future release. You can also screenshot any curves you would like to save at the moment.
+Finally, you export an image of the plot by right clicking on the image and selecting "Export As" and then selecting the image file format.
 
 ### Benchmark Dose Visualizations
 
