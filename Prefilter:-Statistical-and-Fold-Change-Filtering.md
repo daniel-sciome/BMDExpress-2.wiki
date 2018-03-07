@@ -2,7 +2,7 @@
 
 ANOVA, Williams trend, Oriogen, and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded withoutfiltering beforehand. We recommend filtering to reduce noise and modeling run time.
 
-The number of probe sets contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, together with a false discovery rate correction[2] for multiple comparisons, Williams trend test, _**blah-blah**_, and Oriogen _**blah-blah**_ are provided.
+The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams trend test (parametric trend test), and Oriogen (non-parametric trend test)are provided.
 
 After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'Oriogen' from the 'Tools' menu.
 
@@ -22,8 +22,9 @@ Configure ANOVA/Williams and Fold Change options. Click 'Start'.
 
 ### Oriogen Options
 
--   **P-Value Cutoff:** blah-blah
+-   **P-Value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 -   **Number of Initial Bootstrap Samples:** blah-blah
+-   **Number of Maximum Bootstrap Samples:** blah-blah
 -   **Shrinkage Adjustment Percentile:** blah-blah
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
