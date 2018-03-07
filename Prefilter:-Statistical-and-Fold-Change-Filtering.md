@@ -100,3 +100,4 @@ These parameters are changed via the [filter panel](Overview-of-the-Main-View#fi
 -   **Max Fold Change Unsigned**
 -   **Probe ID**
 -   **Unadjusted P-Value**
+-   **Profile** (Oriogen only)
