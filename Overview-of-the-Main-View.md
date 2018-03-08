@@ -12,11 +12,12 @@ Main Toolbar
 -   **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
     -   The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import BMD file function*” described below.
 -   **Import Expression Data:** [Opens a dialog for choosing data to be imported into the current project.](How-to-Use-the-Application#import-dose-response-data)
--   **Import > JSON file:** Imports a `.JSON` project file (project file format from the previous version of BMDExpress).
+-   **Import > JSON file:** Imports a `.json` project file 
 -   **Import > Expression Data:** Opens a dialog for choosing data to be imported into the current project.
 -   **Import > Expression Data:** Imports a `.bmd` project file (project file format from the previous version of BMDExpress).
 -   **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](https://github.com/daniel-sciome/BMDExpress-2/wiki/Overview-of-the-Main-View#exporting-analyses)
 -   **Save Project As:** Saves the current project under a different name.
+-   **Export as JSON:** Saves the current project in `.json` format.
 -   **Close Project:** Closes the current project without exiting the program.
 -   **Update Annotations:** Opens a dialog for [updating the annotation files](How-to-Use-the-Application#update-annotations) used to parse imported data into Entrez Gene IDs.
 
