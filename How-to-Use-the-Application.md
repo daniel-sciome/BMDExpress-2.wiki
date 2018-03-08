@@ -46,3 +46,5 @@ Once the file(s) are loaded into the program, they will be displayed in the lowe
 Switch between expression data files using the data selection panel to the left.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
+
+Once you have loaded your data you should proceed sequentially through [Prefiltering], [Benchmark Dose Analysis], and [Functional Classification].
