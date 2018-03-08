@@ -91,7 +91,7 @@ Allows the user to select and apply specific data filters. The options available
 
 Filters update the data viewed in the charts and results table section as soon as they are entered. There is no need to click an *apply* button to render any changes to the filters. You do need to make sure that the `Apply Filter` checkbox is ticked in the [toggles](#toggles-panel) section though.
 
-It is possible to save the filter settings by first selecting and parameterizing the preferred settings and then clicking `Save Settings` button at the top of the filter section. Note: Due to differences in the size of the results from each data set the "between" function for the settings will be reset with each data set therefore it is recommended that save setting only use functions such as ">" or "<" to save filter settings.
+It is possible to save the filter settings by first selecting and parameterizing the preferred settings and then clicking `Save Settings` button at the top of the filter section. **Note:** Due to differences in the size of the results from each data set the "between" function for the settings will be reset with each data set therefore it is recommended that save setting only use functions such as ">" or "<" to save filter settings.
 
 Results Table
 -------------
