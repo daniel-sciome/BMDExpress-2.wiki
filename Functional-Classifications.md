@@ -185,16 +185,19 @@ The tabular output from functional classification analysis consists of an identi
 -   **BMD List (Conflict):** BMD values from the conflicted probes.
 -   **BMDL List (Conflict):** BMDL values from the conflicted probes.
 -   **BMDU List (Conflict):** BMDU values from the conflicted probes.
--   **Model Counts:** Semi-colon separated entries for model counts denoting the model, total number of genes for that model, and the percentage of total model fits that model accounts for (e.g., Hill 2,2(0.25); etc…)
--   **Mean Fold Change:**
--   **Total Fold Change:**
--   **Standard Deviation Fold Change:**
--   **Median Fold Change:**
--   **Lower Bound of the 95% confidence interval-BMD:**
--   **Upper Bound of the 95% confidence interval-BMD:**
--   **Lower Bound of the 95% confidence interval-BMDL:**
--   **Upper Bound of the 95% confidence interval-BMDL:**
--   **Overall Direction:**
+-   **Model Counts:** Semi-colon separated entries for model counts denoting the model, total number of genes for that model, and the percentage of total model fits that model accounts for (e.g., Hill 2,2(0.25); etc…).
+-   **Mean Fold Change:** Mean fold change of the absolute value of the fold change values for the genes in the category.
+-   **Total Fold Change:** Summed fold change of the absolute value of the fold change values for the genes in the category.
+-   **Standard Deviation Fold Change:** Standard deviation of the absolute value of the fold change values for the genes in the category
+-   **Median Fold Change:** Median fold change of the absolute value of the fold change values for the genes in the category.
+
+-   **Lower Bound of the 95% confidence interval-BMD:** Lower bound of the 95% confidence interval of the BMD values (assumes normal distribution)
+-   **Upper Bound of the 95% confidence interval-BMD:** Upper bound of the 95% confidence interval of the BMD values (assumes normal distribution)
+-   **Lower Bound of the 95% confidence interval-BMDL:** Lower bound of the 95% confidence interval of the BMDL values (assumes normal distribution)
+-   **Upper Bound of the 95% confidence interval-BMDL:** Upper bound of the 95% confidence interval of the BMDL values (assumes normal distribution)
+-   **Lower Bound of the 95% confidence interval-BMDU:** Lower bound of the 95% confidence interval of the BMDU values (assumes normal distribution)
+-   **Upper Bound of the 95% confidence interval-BMDU:** Upper bound of the 95% confidence interval of the BMDU values (assumes normal distribution)
+-   **Overall Direction:** 
 -   **Percent Genes With Overall Direction Up:**
 -   **Percent Genes With Overall Direction Down:**
 -   **Percent Genes With Overall Direction Conflict:**
