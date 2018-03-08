@@ -197,10 +197,10 @@ The tabular output from functional classification analysis consists of an identi
 -   **Upper Bound of the 95% confidence interval-BMDL:** Upper bound of the 95% confidence interval of the BMDL values (assumes normal distribution)
 -   **Lower Bound of the 95% confidence interval-BMDU:** Lower bound of the 95% confidence interval of the BMDU values (assumes normal distribution)
 -   **Upper Bound of the 95% confidence interval-BMDU:** Upper bound of the 95% confidence interval of the BMDU values (assumes normal distribution)
--   **Overall Direction:** 
--   **Percent Genes With Overall Direction Up:**
--   **Percent Genes With Overall Direction Down:**
--   **Percent Genes With Overall Direction Conflict:**
+-   **Overall Direction:** "Up" indicates > 60% genes in the category show up-regulation, "Down" indicates >60% show down-regulation and "Conflict" indicates neither "Up" or "Down" criteria were met.
+-   **Percent Genes With Overall Direction Up:** Fraction of genes that are up-regulated based on max fold change
+-   **Percent Genes With Overall Direction Down:** Fraction of genes that are down-regulated based on max fold change
+-   **Percent Genes With Overall Direction Conflict:** Fraction of genes that have probes that are both down and up-regulated (i.e. one probe down-regulated and another up-regulated).
 
 ### Functional Classification Visualizations
 
