@@ -41,7 +41,7 @@ Next, select the type of log transformation your data was prepared with.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-log-transform.png)
 
-Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown.
+Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest.
 
 Switch between expression data files using the data selection panel to the left.
 
