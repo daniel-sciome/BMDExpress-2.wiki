@@ -35,10 +35,10 @@ Main Toolbar
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-help-menu.png)
 
--   **Tutorial:** [A link to this documentation.](Home)
--   **Credits:** [A popup containing all contributors to the software.](https://github.com/daniel-sciome/BMDExpress-2.0)
--   **About:** [A popup containing general information about the software.](https://github.com/daniel-sciome/BMDExpress-2.0)
--   **License:** [A popup containing all license information regarding this software.](https://github.com/daniel-sciome/BMDExpress-2.0)
+-   **Tutorial:** A link to this documentation.
+-   **Credits:** A popup containing all contributors to the software.
+-   **About:** A popup containing general information about the software.
+-   **License:** A popup containing all license information regarding this software.
 
 Data Selection Area
 ---------
