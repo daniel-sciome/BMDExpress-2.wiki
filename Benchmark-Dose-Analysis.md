@@ -42,7 +42,8 @@ where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0.
 
 * **Exponential 5:**   μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
 
-_Note:_ For the the exponential 2 and 3 models, ‘sign’ is the adverse direction
+**Note:** For the the exponential 2 and 3 models, ‘sign’ is the adverse direction
+**Note2:** Exponential models are intolerant of negative values, hence if the user plans to use the models it is recommended that data be normalized in a manner that does not produce negative values.
 
 #### Parameters
 
