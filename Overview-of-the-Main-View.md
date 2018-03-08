@@ -11,7 +11,7 @@ Main Toolbar
 
 -   **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
     -   The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import > BMD file function*” described below.
--   **Import Expression Data:** [Opens a dialog for choosing data to be imported into the current project.](How-to-Use-the-Application#import-dose-response-data)
+-   **Import Expression Data:** [Opens a dialog for choosing data to be imported into the current project.](
 -   **Import > JSON file:** Imports a `.json` project file 
 -   **Import > Expression Data:** Opens a dialog for choosing data to be imported into the current project.
 -   **Import > BMD file:** Imports a `.bmd` project file (project file format from the previous version of BMDExpress). **Note:** When importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. If it is desired to update the genomic analysis, the Expression Data should re-imported, associated with the updated annotations, and re-analysis from start to finish performed.
