@@ -43,8 +43,8 @@ Next, select the type of log transformation your data was prepared with.
 
 Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest.
 
-Switch between expression data files using the data selection panel to the left.
+Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
 
-Once you have loaded your data you should proceed sequentially through [Prefiltering], [Benchmark Dose Analysis], and [Functional Classification].
+Once you have loaded your data you should proceed sequentially through [Prefiltering](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter%3A-Statistical-and-Fold-Change-Filtering), [Benchmark Dose Analysis], and [Functional Classification].
