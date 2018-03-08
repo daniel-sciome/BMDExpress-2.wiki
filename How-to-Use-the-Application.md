@@ -47,4 +47,4 @@ Switch between expression data files using the data selection panel to the left.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
 
-Once you have loaded your data you should proceed sequentially through [Prefiltering](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter%3A-Statistical-and-Fold-Change-Filtering), [Benchmark Dose Analysis], and [Functional Classification].
+Once you have loaded your data you should proceed sequentially through [Prefiltering](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter%3A-Statistical-and-Fold-Change-Filtering), [Benchmark Dose Analysis] (https://github.com/daniel-sciome/BMDExpress-2/wiki/Benchmark-Dose-Analysis), and [Functional Classification](https://github.com/daniel-sciome/BMDExpress-2/wiki/Functional-Classifications).
