@@ -117,7 +117,7 @@ The tabular output from functional classification analysis consists of an identi
 
     For each category returned by the Category Analysis we ran the test for by creating the 2x2 matrix and passing it to the Fishers Exact Test function.
 
--   **Percentage:** The percentage of the total number of genes on the array that were used as input from the *Benchmark Dose Analysis* and had a reportable BMD based on the filter criteria in the setup of the Functional Classification.
+-   **Percentage:** The percentage of the total number of genes on the array (All Genes (Platform)) that were used as input from the *Benchmark Dose Analysis* and had a reportable BMD based on the filter criteria in the setup of the Functional Classification.
 -   **Gene IDs:** The Entrez Gene identifiers from the probe/probe sets used as input from the *Benchmark Dose Analysis*.
 -   **Gene Symbols:** The unique gene symbols linked to Gene IDs used as input from the “Benchmark Dose Analysis
 -   **Probe IDs**: The Affymetrix probe set or Agilent probe identifiers used as input from the *Benchmark Dose Analysis*.
