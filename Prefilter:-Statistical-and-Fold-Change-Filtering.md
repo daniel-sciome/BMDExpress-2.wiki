@@ -1,10 +1,12 @@
 [Video tutorial demonstrating how to setup statistical filtering](https://www.youtube.com/watch?v=YmzF4rXagzo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=6)
 
-ANOVA, Williams trend [4], Oriogen (Order Restricted Inference for Ordered Gene Expression) [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without filtering beforehand. We recommend filtering to reduce noise and modeling run time.
+ANOVA, Williams trend [4], ORIOGEN (Order Restricted Inference for Ordered Gene Expression) [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without filtering beforehand. We recommend filtering to reduce noise and modeling run time.
 
-The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams trend test (parametric trend test) [4], and Oriogen (non-parametric trend test)[5] are provided.
+The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams trend test (parametric trend test) [4], and Oriogen (non-parametric trend test)[5] are provided. 
 
-After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'Oriogen' from the 'Tools' menu.
+ORIOGEN utilizes non-parametric to simultaneously identify significant genes and groups them according to various patterns of inequalities. In the implementation of ORIOGEN in BMDExpress 2, the overall significance p-value for a gene is computed by testing null hypothesis of no dose response against union of alternate dose response profiles (such as monotone, umbrella shaped etc.).  This method  maximizes computation efficiency by utilizing adaptive bootstrap techniques during significance p-value computation and multiple correction stages. 
+
+After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-anova.png)
 
@@ -29,7 +31,7 @@ Configure ANOVA/Williams and Fold Change options. Click 'Start'.
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
-Configure Oriogen and Fold Change options. Click 'Start'.
+Configure ORIOGEN and Fold Change options. Click 'Start'.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-oriogen-parameters.png)
 #### Fold Change Parameters
